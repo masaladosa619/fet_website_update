@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research & Internships | WCE Sangli</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .header-research::before { background-image: url('liraryBuilding.webp'); }
+        select option {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo-area">
+        <img src="wcelogo.png" alt="WCE Logo">
+        <div class="college-name">
+            <h1>Walchand College of Engineering</h1>
+            <p>Govt. Aided Autonomous Institute</p>
+        </div>
+    </a>
+</header>
+
+<nav>
+    <ul>
+        <li class="dropdown">
+            <a href="index.html">Home ▾</a>
+            <div class="dropdown-content">
+                <a href="index.html">The Experience</a>
+                <a href="index.html">Upcoming Events</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="about.html">About ▾</a>
+            <div class="dropdown-content">
+                <a href="about.html">Our Heritage</a>
+                <a href="about.html">Vision & Mission</a>
+                <a href="about.html">Distinguished Alumni</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="departments.html">Departments ▾</a>
+            <div class="dropdown-content">
+                <a href="departments.html">Computer & IT</a>
+                <a href="departments.html">Core Engineering</a>
+                <a href="departments.html">AI & Robotics</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="admissions.html">Admissions ▾</a>
+            <div class="dropdown-content">
+                <a href="admissions.html">UG & PG Programs</a>
+                <a href="admissions.html">Seat Matrix & Fees</a>
+                <a href="admissions.html">Find Your Path</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="placements.html">Placements ▾</a>
+            <div class="dropdown-content">
+                <a href="placements.html">Placement Stats</a>
+                <a href="placements.html">Top Recruiters</a>
+                <a href="placements.html">Global Alumni Map</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="research.html" class="active">Research ▾</a>
+            <div class="dropdown-content">
+                <a href="research.html">Research Internships</a>
+                <a href="research.html">Faculty Directory</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="entrepreneurship.html">Entrepreneurship ▾</a>
+            <div class="dropdown-content">
+                <a href="entrepreneurship.html">Alumni Founders</a>
+                <a href="entrepreneurship.html">IIE Cell</a>
+            </div>
+        </li>
+        <li class="dropdown">
+            <a href="contact.html">Contact ▾</a>
+            <div class="dropdown-content">
+                <a href="contact.html">Direct Inquiry</a>
+                <a href="contact.html">Virtual Campus</a>
+            </div>
+        </li>
+        <li style="display: flex; align-items: center;"><button class="theme-toggle" onclick="toggleTheme()">🌓 Theme</button></li>
+    </ul>
+</nav>
+
+<div class="page-header header-research">
+    <h2>Research & Internships</h2>
+    <p>Innovate, Discover, and Collaborate with our Esteemed Faculty.</p>
+</div>
+
+<div class="container">
+    <p class="section-subtitle">Apply for a Research Internship by selecting a professor from our distinguished faculty and submitting your request. Take part in groundbreaking research shaping the future of engineering.</p>
+    
+    <div class="row">
+        <div class="col-1">
+            <div class="card card-full-height">
+                <h3 style="margin-bottom: 30px;">Research Internship Application</h3>
+                <form class="contact-form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Your research internship request has been submitted successfully!');">
+                    <label for="student-name">Full Name</label>
+                    <input type="text" id="student-name" placeholder="E.g. Alexander Pierce" required>
+                    
+                    <label for="student-email">Email Address</label>
+                    <input type="email" id="student-email" placeholder="alexander@example.com" required>
+                    
+                    <label for="student-branch">Your Branch / Department</label>
+                    <input type="text" id="student-branch" placeholder="E.g. Computer Science" required>
+                    
+                    <label for="prof-select">Select Professor</label>
+                    <select id="prof-select" style="width: 100%; padding: 18px; margin-bottom: 30px; border: 1px solid #e0e0e0; border-radius: 10px; font-family: 'Manrope', sans-serif; font-size: 1rem; background: #fafafa; transition: var(--transition);" required onfocus="this.style.borderColor='var(--gold)'; this.style.background='var(--white)'; this.style.boxShadow='0 0 0 4px rgba(212, 175, 55, 0.1)';" onblur="this.style.borderColor='#e0e0e0'; this.style.background='#fafafa'; this.style.boxShadow='none';">
+                        <option value="" disabled selected>-- Choose a Professor --</option>
+                        <option value="Dr. Surendra Singh Rathod">Dr. Surendra Singh Rathod - Director & Professor (Electronics Engineering)</option>
+                        <option value="Dr. Udaykumar Anna Dabade">Dr. Udaykumar Anna Dabade - Deputy Director & Professor (Mechanical Engineering)</option>
+                        <option value="Dr. A. K. Mali">Dr. A. K. Mali - Head of Department (Civil Engineering)</option>
+                        <option value="Dr. S. U. Sapkal">Dr. S. U. Sapkal - Head of Department (Mechanical Engineering)</option>
+                        <option value="Dr. V. P. Mohale">Dr. V. P. Mohale - Head of Department (Electrical Engineering)</option>
+                        <option value="Dr. S. D. Ruikar">Dr. S. D. Ruikar - Head of Department (Electronics Engineering)</option>
+                        <option value="Dr. Medha A. Shah">Dr. Medha A. Shah - Head of Department (Computer Science & Engg.)</option>
+                        <option value="Dr. R. R. Rathod">Dr. R. R. Rathod - Head of Department (Information Technology)</option>
+                        <option value="Dr. Sachin Paramane">Dr. Sachin Paramane - Head of Department (Robotics and Automation)</option>
+                        <option value="Prof. A. A. Powar">Prof. A. A. Powar - Head of Department (Humanities and Science)</option>
+                    </select>
+                    
+                    <label for="statement">Statement of Purpose / Research Interest</label>
+                    <textarea id="statement" rows="5" placeholder="Briefly describe why you want to work under this professor and your research interests." required></textarea>
+                    
+                    <button type="submit">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul>
+                <li>📍 Vishrambag, Sangli – 416415</li>
+                <li>📞 +91 233 2300383</li>
+                <li>✉ info@walchandsangli.ac.in</li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="about.html">About WCE</a></li>
+                <li><a href="departments.html">Departments</a></li>
+                <li><a href="placements.html">Career Development</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Legal & Policy</h4>
+            <ul>
+                <li><a href="#">DTE Maharashtra</a></li>
+                <li><a href="#">Mandatory Disclosures</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">RTI Act</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Walchand College of Engineering, Sangli. Uncompromising Excellence.</p>
+    </div>
+</footer>
+
+</body>
+</html>
